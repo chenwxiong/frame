@@ -21,6 +21,25 @@ flutter run
 
 iOS 真机安装、`.ipa` 导出和 TestFlight 分发必须在 macOS 上完成，并需要 Xcode 与 Apple 开发者签名配置。
 
+在 MacBook 上拉取并运行：
+
+```bash
+git clone https://github.com/chenwxiong/frame.git
+cd frame
+flutter doctor
+flutter pub get
+flutter run
+```
+
+如果要指定 iOS 模拟器或真机：
+
+```bash
+flutter devices
+flutter run -d <device-id>
+```
+
+也可以用 Xcode 打开：
+
 ```bash
 flutter pub get
 open ios/Runner.xcworkspace
